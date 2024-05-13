@@ -14,3 +14,7 @@ src/environments/environment.tsを作成してFirebaseコンソールでコピ�
   ```
   npm run start
   ```
+
+### 画面イメージはNotionで管理
+https://ossified-elephant-7c0.notion.site/34342cf4e9124dd0897c674b3ce75750?pvs=4
+
